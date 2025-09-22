@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffeb3b, #ff9800); /* gradient background */
+  font-family: Arial, sans-serif;
+}
+
+div {
+  width: 400px;
+  margin: 120px auto;             /* center the box horizontally */
+  padding: 20px;
+  background-color: blueviolet;
+  border-radius: 20px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* smooth shadow */
+  text-align: center;             /* center content */
+  color: white;
+}
+
+#hed {
+  color: yellow;
+  margin-bottom: 20px;
+}
+
+#guessnumber {
+  width: 80%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+#btn {
+  padding: 10px 20px;
+  background-color: yellow;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+#btn:hover {
+  background-color: gold;
+  transform: scale(1.05); /* hover effect */
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+#score {
+  margin-top: 15px;
+  font-size: 20px;
+  color: lightgreen;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+  
+<div>
+<h1 id="hed">Guess The Number</h1>
+<input type="text" id="guessnumber">
+<button onclick="done()" id="btn" >Check</button>
+<h3 id="result">you are right/wrong</h3>
+<h2 id="score">score:10</h2>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    var guessnumber = document.getElementById("guessnumber")
+    var result = document.getElementById("result")
+    var score = document.getElementById("score")
+
+    var randomnumber = Math.floor(Math.random()*10)+1
+    var scorenumber=10
+    function done(){
+        var entered = guessnumber.value
+        if(randomnumber==entered){
+            console.log("right")
+            result.textContent="right"
+            alert("you have won 😉......")
+        }
+        else{
+            scorenumber=scorenumber-1;
+            score.textContent="Score"+scorenumber
+            console.log("wrong")
+            result.textContent="wrong"
+        }
+    }
+
+
+</script>
+</body>
+</html>
